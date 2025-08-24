@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bank Account System</title>
+  <link rel="stylesheet" href="bank account.css">
+  
+</head>
+<body>
+  <div class="container">
+    <h2>Bank Account System</h2>
+    <form id="account-form">
+      <label for="account-number">Account Number:</label>
+      <input type="text" id="account-number" required>
+
+      <label for="account-holder">Account Holder:</label>
+      <input type="text" id="account-holder" required>
+
+      <label for="initial-balance">Initial Balance:</label>
+      <input type="number" id="initial-balance" required>
+
+      <button id="create-account-btn">Create Account</button>
+    </form>
+  
+
+
+
+
+
+    <form id="transaction-form" style="display: none;">
+      <label for="transaction-type">Transaction Type:</label>
+      <select id="transaction-type">
+        <option value="deposit">Deposit</option>
+        <option value="withdrawal">Withdrawal</option>
+        <option value="transfer">Transfer</option>
+      </select>
+      <button id="check-account-status-btn">Check Account Status</button>
+
+
+
+      <label for="transaction-amount">Amount:</label>
+      <input type="number" id="transaction-amount" required>
+
+      <label for="recipient-account" style="display: none;">Recipient Account Number:</label>
+      <input type="text" id="recipient-account" style="display: none;">
+
+      <button id="perform-transaction-btn">Perform Transaction</button>
+    </form>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <script src="bank account.js"></script>
+</body>
+</html>
